@@ -1,0 +1,12 @@
+repositories:
+  px4_msgs:
+    type: git
+    url: https://github.com/PX4/px4_msgs.git
+    # Must match the PX4 firmware on the Pixhawk (v1.17.0) and the PX4 used for
+    # simulation (~/PX4-Autopilot at the same tag). After changing all three,
+    # update the _vN topic names in drone_bringup/config/px4_topics.yaml.
+    version: v1.17.0
+  Micro-XRCE-DDS-Agent:
+    type: git
+    url: https://github.com/eProsima/Micro-XRCE-DDS-Agent.git
+    version: v2.4.3

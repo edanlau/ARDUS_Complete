@@ -1,0 +1,59 @@
+# Scenario: a lawnmower sweep over a small soccer field, 50 m x 30 m, at 10 m.
+#   run_sim.sh -m soccer_field
+# Home is the south-west corner. Rows run East-West along the 50 m length,
+# With align_with_takeoff_heading (on in mission.yaml and mission_sim.yaml) the whole
+# pattern turns with the drone: read East as "straight ahead of the drone at takeoff"
+# and North as "to its left".
+# 5 m apart. Seen from above (N up, E right):
+#
+#    30 m N   13 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 14
+#                ^
+#    25 m N   12 <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 11
+#                                                          ^
+#    20 m N    9 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 10
+#                ^
+#    15 m N    8 <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<  7
+#                                                          ^
+#    10 m N    5 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  6
+#                ^
+#     5 m N    4 <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<  3
+#                                                          ^
+#     0 m N    1 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  2
+#           home (0 m E)                                 50 m E
+#
+# Order: 1 (above home) -> 2 -> 3 -> ... -> 14, alternating direction; ends at the
+# north-east corner.
+# Expect: TAKEOFF -> TRANSIT (waypoint 1) -> SEARCH (2..14) -> RETURN ("all waypoints
+# done") -> COMPLETE. 380 m of sweep at 3 m/s plus a 3 s hover at each of the 14
+# waypoints: about 3 minutes, plus the 10 m climb and PX4's Return home.
+# Farthest point is waypoint 14, 58 m from home (limit 100 m); height 10 m (limit 50 m).
+#
+# Waypoint 1 is directly above home, where the takeoff ends: it only adds a 3 s
+# hover before the first row. Delete its line to start the row straight away.
+#
+# Row spacing should be no wider than the camera's ground footprint at 10 m.
+# To fit a different field, change the 50.0s (length) and the row lines (width).
+#
+# A scenario is loaded after mission_sim.yaml and safety.yaml and lists only what
+# it changes. Write every number with a decimal point (20.0, not 20).
+/**:
+  ros__parameters:
+    # x = East, y = North, z = Up, metres from home.
+    waypoint_hold_s: 3.0          # Hover 3 s at each waypoint
+    waypoints_enu: [ 0.0,  0.0, 10.0,    # 1   row 1 (south edge), going East
+                    50.0,  0.0, 10.0,    # 2
+                    50.0,  5.0, 10.0,    # 3   row 2, going West
+                     0.0,  5.0, 10.0,    # 4
+                     0.0, 10.0, 10.0,    # 5   row 3, going East
+                    50.0, 10.0, 10.0,    # 6
+                    50.0, 15.0, 10.0,    # 7   row 4, going West
+                     0.0, 15.0, 10.0,    # 8
+                     0.0, 20.0, 10.0,    # 9   row 5, going East
+                    50.0, 20.0, 10.0,    # 10
+                    50.0, 25.0, 10.0,    # 11  row 6, going West
+                     0.0, 25.0, 10.0,    # 12
+                     0.0, 30.0, 10.0,    # 13  row 7 (north edge), going East
+                    50.0, 30.0, 10.0]    # 14
+    takeoff_altitude_m: 10.0
+    cruise_speed_m_s: 3.0         # Slow enough for early real flights
+    acceptance_radius_m: 1.0

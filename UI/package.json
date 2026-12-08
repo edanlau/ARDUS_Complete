@@ -1,0 +1,20 @@
+{
+  "name": "ardus-mission-control",
+  "private": true,
+  "description": "ARDUS Mission Control: ground-station web UI (React client + Node server)",
+  "scripts": {
+    "install": "npm --prefix client install && npm --prefix server install",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "demo": "npm --prefix server run demo",
+    "demo:sitl": "node scripts/demo-sitl.mjs",
+    "demo:video": "node e2e/demo-video.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "lint": "npm --prefix client run lint",
+    "test": "npm --prefix server test",
+    "test:ui": "node e2e/ui.e2e.mjs && node e2e/configs.e2e.mjs",
+    "screenshots": "node e2e/screenshots.mjs",
+    "test:sitl": "node e2e/sitl-mavlink.mjs"
+  }
+}

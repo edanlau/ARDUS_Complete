@@ -1,0 +1,6 @@
+# Cora Z7 detection link. Used by fpga_bridge.
+/**:
+  ros__parameters:
+    fpga_address: "192.168.10.2"    # Only accept packets from this address
+    listen_port: 5005
+    packet_version: 1               # Bump when the packet format changes on either side

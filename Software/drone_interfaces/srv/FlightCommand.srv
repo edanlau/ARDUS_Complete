@@ -1,0 +1,13 @@
+# mission_manager asks offboard_controller to do one discrete thing.
+
+uint8 START_OFFBOARD=1   # Switch to Offboard and arm. Automated sim tests only:
+                         # refused unless offboard_controller allow_self_arm is true
+uint8 RETURN=2           # Hand over to PX4 Return mode
+uint8 LAND=3             # Hand over to PX4 Land mode
+uint8 DISARM=4
+
+uint8 command
+---
+bool success           # The command was sent to PX4. Watch vehicle_status to
+                       # see whether PX4 accepted it.
+string message

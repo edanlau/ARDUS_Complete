@@ -1,0 +1,21 @@
+# Mission-level limits. Used by safety_monitor (and mission_manager for the
+# home-distance check). PX4's own failsafes are separate; see params/px4_params.md.
+# Checks only run while the mission is flying. The first one that trips sends
+# the drone home.
+/**:
+  ros__parameters:
+    min_battery_percent: 30.0       # Return above PX4's low-battery level, with margin
+    battery_low_s: 3.0              # ...once below it this long (ignores dips under load)
+    max_distance_from_home_m: 100.0 # Horizontal, from the mission's home. Also the limit
+                                    # mission_manager checks waypoints against
+    max_height_above_home_m: 50.0   # Above the mission's home. Also the limit mission_manager
+                                    # checks waypoints and takeoff altitude against
+    max_mission_time_s: 900.0       # Counted from takeoff
+    gps_invalid_s: 1.0              # Position estimate invalid this long -> Return
+    px4_timeout_s: 2.0              # No PX4 messages this long -> Return (mostly for the log)
+    heartbeat_timeout_s: 2.0        # Perception topic silent this long -> Return
+    # Perception heartbeats. OFF until fpga_bridge and thermal_detector are written:
+    # as stubs they publish nothing, so these checks would send every flight home
+    # 2 s after takeoff. Turn each on when its node publishes every frame.
+    check_rgb_heartbeat: false      # Watch /perception/rgb/detections (fpga_bridge)
+    check_thermal_heartbeat: false  # Watch /perception/thermal/detections (thermal_detector)

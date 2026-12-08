@@ -1,0 +1,14 @@
+# Scenario: a mission that must be refused before takeoff.
+#   run_sim.sh -m rejected_far_waypoint
+# Waypoint 2 is 600 m north, past max_distance_from_home_m (100 m in safety.yaml).
+# Expect: mission_manager exits at startup with "bad mission configuration:
+# waypoint 2 is 600 m from home (limit 100 m)" (in the nodes window and
+# ~/ersds_sim_runs/latest_launch.log), and the drone never takes off.
+#
+# A scenario is loaded after mission_sim.yaml and safety.yaml and lists only what
+# it changes. Write every number with a decimal point (600.0, not 600).
+/**:
+  ros__parameters:
+    waypoints_enu: [0.0, 0.0, 5.0,
+                    0.0, 600.0, 5.0,
+                    0.0, 0.0, 5.0]

@@ -1,0 +1,53 @@
+# Scenario: a lawnmower (boustrophedon) sweep over a 30 x 30 m area north-east of home.
+#   run_sim.sh -m lawnmower
+# With align_with_takeoff_heading (on in mission.yaml and mission_sim.yaml) the whole
+# pattern turns with the drone: read East as "straight ahead of the drone at takeoff"
+# and North as "to its left".
+# Rows run East-West, 5 m apart, at 15 m. Seen from above (N up, E right):
+#
+#    30 m N   13 >>>>>>>>>>>>>>>>>>>>>>>>>>>> 14
+#                ^
+#    25 m N   12 <<<<<<<<<<<<<<<<<<<<<<<<<<<< 11
+#                                             ^
+#    20 m N    9 >>>>>>>>>>>>>>>>>>>>>>>>>>>> 10
+#                ^
+#    15 m N    8 <<<<<<<<<<<<<<<<<<<<<<<<<<<<  7
+#                                             ^
+#    10 m N    5 >>>>>>>>>>>>>>>>>>>>>>>>>>>>  6
+#                ^
+#     5 m N    4 <<<<<<<<<<<<<<<<<<<<<<<<<<<<  3
+#                                             ^
+#     0 m N    1 >>>>>>>>>>>>>>>>>>>>>>>>>>>>  2
+#           home (0 m E)                    30 m E
+#
+# Expect: TAKEOFF -> TRANSIT (waypoint 1) -> SEARCH (2..14) -> RETURN ("all waypoints
+# done") -> COMPLETE. The sweep is 240 m at 3 m/s with a 3 s hover at each of the
+# 14 waypoints: about 2 minutes, plus the climb and PX4's Return home. Farthest point is waypoint 14, 42 m from home (limit 100 m).
+#
+# To change the pattern: rows are the pairs of lines below. Keep every point
+# within 100 m of home (sqrt(x*x + y*y)) and at most 50 m up (safety.yaml).
+# Row spacing should be no wider than the camera footprint at this height.
+#
+# A scenario is loaded after mission_sim.yaml and safety.yaml and lists only what
+# it changes. Write every number with a decimal point (15.0, not 15).
+/**:
+  ros__parameters:
+    # x = East, y = North, z = Up, metres from home.
+    waypoints_enu: [ 0.0,  0.0, 15.0,    # 1   row 1, going East
+                    30.0,  0.0, 15.0,    # 2
+                    30.0,  5.0, 15.0,    # 3   row 2, going West
+                     0.0,  5.0, 15.0,    # 4
+                     0.0, 10.0, 15.0,    # 5   row 3, going East
+                    30.0, 10.0, 15.0,    # 6
+                    30.0, 15.0, 15.0,    # 7   row 4, going West
+                     0.0, 15.0, 15.0,    # 8
+                     0.0, 20.0, 15.0,    # 9   row 5, going East
+                    30.0, 20.0, 15.0,    # 10
+                    30.0, 25.0, 15.0,    # 11  row 6, going West
+                     0.0, 25.0, 15.0,    # 12
+                     0.0, 30.0, 15.0,    # 13  row 7, going East
+                    30.0, 30.0, 15.0]    # 14
+    takeoff_altitude_m: 15.0
+    cruise_speed_m_s: 3.0         # Slow enough for early real flights
+    waypoint_hold_s: 3.0          # Hover this long at each waypoint (0.0: turn without stopping)
+    acceptance_radius_m: 1.0

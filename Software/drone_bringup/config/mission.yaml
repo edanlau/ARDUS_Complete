@@ -1,0 +1,33 @@
+# Real-flight mission. Used by mission_manager and survey_planner.
+# "/**" means "every node this file is given to", so one file can feed several nodes.
+#
+# Write every number with a decimal point (5.0, not 5): ROS rejects a whole
+# number in a list of decimals, and the node will not start.
+/**:
+  ros__parameters:
+    # Waypoint flight, until survey_planner is written. x, y, z triples in metres
+    # from where the drone took off: x = East, y = North, z = Up.
+    # With align_with_takeoff_heading (below), the whole pattern is turned about the
+    # takeoff point so the first leg points where the drone faced at takeoff.
+    # First real test: climb to 5 m, hover 10 s over the launch point, Return.
+    # mission_manager refuses any waypoint lower than 2 m, farther than
+    # max_distance_from_home_m or higher than max_height_above_home_m (safety.yaml).
+    waypoints_enu: [0.0, 0.0, 5.0]
+    takeoff_altitude_m: 5.0
+    climb_rate_m_s: 1.0
+    cruise_speed_m_s: 2.0
+    acceptance_radius_m: 1.0
+    waypoint_hold_s: 10.0
+    face_first_leg: true          # Face along the first leg for the whole flight (false: keep the takeoff heading)
+    align_with_takeoff_heading: true  # Turn the pattern so its first leg points where the drone
+                                      # faces at takeoff (false: waypoints are East/North)
+    landed_disarm_s: 5.0          # Backup: disarm if PX4 has not, this long after landing
+
+    # Survey (used once survey_planner exists).
+    # TODO before any survey flight: replace the zeros with the search area corners.
+    area_latitudes: [0.0, 0.0, 0.0, 0.0]      # WGS84 degrees, corners in order
+    area_longitudes: [0.0, 0.0, 0.0, 0.0]
+    search_altitude_m: 30.0                   # Must clear every obstacle (no avoidance)
+    track_overlap: 0.2                        # 0..1, share of footprint between legs
+    investigate_targets: true
+    investigate_hold_s: 5.0

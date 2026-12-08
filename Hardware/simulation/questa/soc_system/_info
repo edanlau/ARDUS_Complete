@@ -1,0 +1,3561 @@
+m255
+K4
+z2
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/fpga/ardus/simulation/questa
+valtdq_dqs2_acv_connect_to_hard_phy_cyclonev
+2C:/fpga/ardus/soc_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv
+Z1 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z2 !s110 1796342320
+!i10b 1
+!s100 Q1F4oQG2go<JQJ=0>O8FH2
+IEN9_U:H2<9Y?YENdfL0]T3
+S1
+R0
+Z3 w1795724585
+8C:/fpga/ardus/soc_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv
+!i122 167
+L0 19 2439
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z6 !s108 1796342320.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altdq_dqs2_acv_connect_to_hard_phy_cyclonev.sv|
+!i113 0
+Z7 o-sv -work soc_system -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z8 !s92 -sv -work soc_system +incdir+C:/fpga/ardus/soc_system/synthesis/submodules -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z9 tCvgOpt 0 defaultOptions 1085333592
+valtera_avalon_jtag_uart
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart.sv
+R1
+Z10 !s110 1796342319
+!i10b 1
+!s100 VmzlWO3FNngB7T4c4jIKV1
+IMIBK?ODMjCTHh^fZPJRnK0
+S1
+R0
+Z11 w1795724512
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart.sv
+!i122 164
+L0 22 269
+R4
+R5
+r1
+!s85 0
+31
+Z12 !s108 1796342319.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart.sv|
+!i113 0
+R7
+R8
+R9
+valtera_avalon_jtag_uart_scfifo_r
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_r.sv
+R1
+R2
+!i10b 1
+!s100 mk4GOGc3?S8W0Nc1XM_ie3
+IQPW`Q5?hh8F`?knR94Qcg1
+S1
+R0
+R11
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_r.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_r.sv
+!i122 165
+L0 22 91
+R4
+R5
+r1
+!s85 0
+31
+R12
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_r.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_r.sv|
+!i113 0
+R7
+R8
+R9
+valtera_avalon_jtag_uart_scfifo_w
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_w.sv
+R1
+R2
+!i10b 1
+!s100 B2hPl>i5^RL=NXPeX=iC:3
+IV>C78amc:1O?SdM8zPB;T0
+S1
+R0
+R11
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_w.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_w.sv
+!i122 166
+L0 22 90
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_w.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_jtag_uart_scfifo_w.sv|
+!i113 0
+R7
+R8
+R9
+valtera_avalon_mm_bridge
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_mm_bridge.v
+Z13 !s110 1796342303
+!i10b 1
+!s100 AAioCI3]aB3TRZnV?eGzj2
+IP^Z5V5D1zJa2a2B;bI=Ub1
+R0
+R11
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_mm_bridge.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_mm_bridge.v
+!i122 89
+L0 25 276
+R4
+R5
+r1
+!s85 0
+31
+Z14 !s108 1796342303.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_mm_bridge.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_mm_bridge.v|
+!i113 0
+Z15 o-work soc_system -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z16 !s92 -work soc_system +incdir+C:/fpga/ardus/soc_system/synthesis/submodules -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+valtera_avalon_packets_to_master
+Z17 2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_packets_to_master.v
+Z18 !s110 1796342306
+!i10b 1
+!s100 Rml:EiC]VFOeND3mCbFkJ1
+IUW^OVR@o6I3PZS0?mBGb40
+R0
+Z19 w1795724553
+Z20 8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_packets_to_master.v
+Z21 FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_packets_to_master.v
+!i122 103
+L0 22 119
+R4
+R5
+r1
+!s85 0
+31
+Z22 !s108 1796342306.000000
+Z23 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_packets_to_master.v|
+Z24 !s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_packets_to_master.v|
+!i113 0
+R15
+R16
+R9
+valtera_avalon_sc_fifo
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_sc_fifo.v
+Z25 !s110 1796342297
+!i10b 1
+!s100 5BK1b[bhL0>Ei=h=H:bmS0
+I[7Qn7c`DVncGiO8=>XnhK2
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_sc_fifo.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_sc_fifo.v
+!i122 65
+L0 21 895
+R4
+R5
+r1
+!s85 0
+31
+Z26 !s108 1796342297.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_sc_fifo.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_sc_fifo.v|
+!i113 0
+R15
+R16
+R9
+valtera_avalon_st_bytes_to_packets
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_bytes_to_packets.v
+R18
+!i10b 1
+!s100 AAE2>4k^=9V[;a8W^=jeg2
+I4cX3aC@b1V1B=znL1iMG01
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_bytes_to_packets.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_bytes_to_packets.v
+!i122 105
+L0 19 192
+R4
+R5
+r1
+!s85 0
+31
+R22
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_bytes_to_packets.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_bytes_to_packets.v|
+!i113 0
+R15
+R16
+R9
+valtera_avalon_st_clock_crosser
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_clock_crosser.v
+Z27 !s110 1796342307
+!i10b 1
+!s100 QiYGZc<IaMMjd@be;a>]D2
+I18e3bH?mP6NB@BTTEQNM?0
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_clock_crosser.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_clock_crosser.v
+!i122 110
+L0 22 120
+R4
+R5
+r1
+!s85 0
+31
+Z28 !s108 1796342307.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_clock_crosser.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_clock_crosser.v|
+!i113 0
+R15
+R16
+R9
+valtera_avalon_st_idle_inserter
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_inserter.v
+Z29 !s110 1796342308
+!i10b 1
+!s100 liL>@7U9D8;iB@5EW?6^m3
+ILlSL7Ed<USDl<FO_IB6zN3
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_inserter.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_inserter.v
+!i122 113
+L0 19 54
+R4
+R5
+r1
+!s85 0
+31
+Z30 !s108 1796342308.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_inserter.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_inserter.v|
+!i113 0
+R15
+R16
+R9
+valtera_avalon_st_idle_remover
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_remover.v
+R29
+!i10b 1
+!s100 SLLAfhbJEGCkY:>g:aKP=0
+IB_ilC8?l7<mg<2hVCV7YI3
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_remover.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_remover.v
+!i122 112
+L0 19 52
+R4
+R5
+r1
+!s85 0
+31
+R30
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_remover.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_idle_remover.v|
+!i113 0
+R15
+R16
+R9
+valtera_avalon_st_jtag_interface
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_jtag_interface.v
+R18
+!i10b 1
+!s100 :OUE5=:K8[4Uo>6YACL0>1
+I=7NOi4HLEePI8>`WY_MYV3
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_jtag_interface.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_jtag_interface.v
+!i122 106
+L0 20 205
+R4
+R5
+r1
+!s85 0
+31
+R22
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_jtag_interface.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_jtag_interface.v|
+!i113 0
+R15
+R16
+R9
+valtera_avalon_st_packets_to_bytes
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_packets_to_bytes.v
+R18
+!i10b 1
+!s100 of=;L<64LF6:mAQIXcf`:3
+IG<HfOMGMPM`O=80dm@Jm80
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_packets_to_bytes.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_packets_to_bytes.v
+!i122 104
+L0 19 235
+R4
+R5
+r1
+!s85 0
+31
+R22
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_packets_to_bytes.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_packets_to_bytes.v|
+!i113 0
+R15
+R16
+R9
+valtera_avalon_st_pipeline_base
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_pipeline_base.v
+Z31 !s110 1796342315
+!i10b 1
+!s100 eQnak>4ELc:EAQ1nAgeSk2
+I9HS08W;TK^oN0z26k=NXo0
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_pipeline_base.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_pipeline_base.v
+!i122 142
+L0 22 118
+R4
+R5
+r1
+!s85 0
+31
+Z32 !s108 1796342315.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_pipeline_base.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_avalon_st_pipeline_base.v|
+!i113 0
+R15
+R16
+R9
+valtera_jtag_control_signal_crosser
+Z33 2C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_dc_streaming.v
+R27
+!i10b 1
+!s100 01cEXaQo0>Xl4R>XKJ8U=2
+IB@z6=?CiXP`;mE^T?]MO62
+R0
+R19
+Z34 8C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_dc_streaming.v
+Z35 FC:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_dc_streaming.v
+!i122 107
+L0 30 40
+R4
+R5
+r1
+!s85 0
+31
+R22
+Z36 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_dc_streaming.v|
+Z37 !s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_dc_streaming.v|
+!i113 0
+R15
+R16
+R9
+valtera_jtag_dc_streaming
+R33
+R27
+!i10b 1
+!s100 J6X=IO<OUg5LNN82e4CfM2
+IIN5J94:UWH^B[F1Ta83Pk1
+R0
+R19
+R34
+R35
+!i122 107
+L0 135 127
+R4
+R5
+r1
+!s85 0
+31
+R22
+R36
+R37
+!i113 0
+R15
+R16
+R9
+valtera_jtag_sld_node
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_sld_node.v
+R27
+!i10b 1
+!s100 ^OZd?Wg08Jz18PLQoUQe00
+IHD_z`z^<?D7YNZa?Bc98Z3
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_sld_node.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_sld_node.v
+!i122 108
+L0 17 245
+R4
+R5
+r1
+!s85 0
+31
+R28
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_sld_node.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_sld_node.v|
+!i113 0
+R15
+R16
+R9
+valtera_jtag_src_crosser
+R33
+R27
+!i10b 1
+!s100 kcaFiJXA89`mX5zH?3o=;3
+ID@>5S8UY<b9G2a8XRZb2N0
+R0
+R19
+R34
+R35
+!i122 107
+L0 72 62
+R4
+R5
+r1
+!s85 0
+31
+R22
+R36
+R37
+!i113 0
+R15
+R16
+R9
+valtera_jtag_streaming
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_streaming.v
+R27
+!i10b 1
+!s100 @8bjd?kX?KifbY28V;dFn2
+Ih7W??8Zj<ceabz3]:CI0O0
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_streaming.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_streaming.v
+!i122 109
+L0 18 617
+R4
+R5
+r1
+!s85 0
+31
+R28
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_streaming.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_jtag_streaming.v|
+!i113 0
+R15
+R16
+R9
+valtera_mem_if_dll_cyclonev
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv
+R1
+R2
+!i10b 1
+!s100 Zcd@m1a?9afA>hJZzCd9E0
+I0i^iXfOg5E=J>:fQbWoCa2
+S1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv
+!i122 168
+L0 23 60
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_dll_cyclonev.sv|
+!i113 0
+R7
+R8
+R9
+valtera_mem_if_hard_memory_controller_top_cyclonev
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv
+R1
+R2
+!i10b 1
+!s100 jeH_1_5^aDe=X3E]P0Nz=2
+ITn<<F2@`8LYISzOJg_DmM1
+S1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv
+!i122 169
+L0 18 1872
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hard_memory_controller_top_cyclonev.sv|
+!i113 0
+R7
+R8
+R9
+valtera_mem_if_hhp_qseq_synth_top
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v
+Z38 !s110 1796342304
+!i10b 1
+!s100 HoRc=cm:R;[d2;lV[B3o22
+IYil=[fXAT`Yh5<>FhTS;42
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v
+!i122 94
+L0 15 16
+R4
+R5
+r1
+!s85 0
+31
+Z39 !s108 1796342304.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_hhp_qseq_synth_top.v|
+!i113 0
+R15
+R16
+R9
+valtera_mem_if_oct_cyclonev
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv
+R1
+Z40 !s110 1796342321
+!i10b 1
+!s100 FD:b?YedmP^>EUADWU1?=0
+IWKD]431co3:]d]YLOS9QL0
+S1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv
+!i122 170
+L0 23 82
+R4
+R5
+r1
+!s85 0
+31
+Z41 !s108 1796342321.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_mem_if_oct_cyclonev.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_address_alignment
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_address_alignment.sv
+R1
+Z42 !s110 1796342311
+!i10b 1
+!s100 3``]VJ6UK2QieSRS:>K];2
+I[S6m4YMXeWi>A1]EUn8192
+S1
+R0
+Z43 w1795724555
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_address_alignment.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_address_alignment.sv
+!i122 124
+L0 26 238
+R4
+R5
+r1
+!s85 0
+31
+Z44 !s108 1796342311.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_address_alignment.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_address_alignment.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_arb_adder
+Z45 2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_arbitrator.sv
+R1
+R42
+!i10b 1
+!s100 Cl8VSH5Y96M;_8kb9eOi[0
+I4LacnKn0Jji0hLhiCGi1O3
+S1
+R0
+R43
+Z46 8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_arbitrator.sv
+Z47 FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_arbitrator.sv
+!i122 127
+L0 228 45
+R4
+R5
+r1
+!s85 0
+31
+R44
+Z48 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_arbitrator.sv|
+Z49 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_arbitrator.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_arbitrator
+R45
+R1
+R42
+!i10b 1
+!s100 `YAD1b22kAEW8zWHi:;FN1
+IQEPl>i=cD4UHH47Ec`>;80
+S1
+R0
+R43
+R46
+R47
+!i122 127
+L0 103 121
+R4
+R5
+r1
+!s85 0
+31
+R44
+R48
+R49
+!i113 0
+R7
+R8
+R9
+valtera_merlin_axi_master_ni
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_master_ni.sv
+R1
+R10
+!i10b 1
+!s100 ndog8:gJfkFLd<KS<1G]m3
+IV5=@DKNabln>zJH7O<Kj`3
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_master_ni.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_master_ni.sv
+!i122 163
+L0 27 744
+R4
+R5
+r1
+!s85 0
+31
+R12
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_master_ni.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_master_ni.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_axi_slave_ni
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_slave_ni.sv
+R1
+R31
+!i10b 1
+!s100 7J0HgfgzTz9]O<Y]Je?:R2
+Ij87g@QzVXTRTXFzLJ8D`=2
+S1
+R0
+Z50 w1795724559
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_slave_ni.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_slave_ni.sv
+!i122 145
+L0 22 852
+R4
+R5
+r1
+!s85 0
+31
+R32
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_slave_ni.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_axi_slave_ni.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_burst_adapter
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter.sv
+R1
+Z51 !s110 1796342318
+!i10b 1
+!s100 WLZm]?j0I1W0SmD_oQWb>1
+ITKM=RN<>AhbW`C:nTXmn01
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter.sv
+!i122 158
+L0 21 241
+R4
+R5
+r1
+!s85 0
+31
+Z52 !s108 1796342318.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_burst_adapter_13_1
+Z53 2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter_13_1.sv
+R1
+R51
+!i10b 1
+!s100 1jiOSiYggQ4HbH7:RKd:m2
+ImaF<@Cn1;9T4?1;OXL0g52
+S1
+R0
+R43
+Z54 8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter_13_1.sv
+Z55 FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter_13_1.sv
+!i122 159
+L0 264 909
+R4
+R5
+r1
+!s85 0
+31
+R52
+Z56 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter_13_1.sv|
+Z57 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_adapter_13_1.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_burst_adapter_adder
+R53
+R1
+R51
+!i10b 1
+!s100 mB6e]A2P5f154e43LaD<30
+I[?HSz_aAVAo9NBd1aLIZ_3
+S1
+R0
+R43
+R54
+R55
+!i122 159
+L0 55 20
+R4
+R5
+r1
+!s85 0
+31
+R52
+R56
+R57
+!i113 0
+R7
+R8
+R9
+valtera_merlin_burst_adapter_burstwrap_increment
+R53
+R1
+R51
+!i10b 1
+!s100 2M03jIfONDO55MBD4mL`L1
+IZU@aU;kn[PKOeZABofH^S0
+S1
+R0
+R43
+R54
+R55
+!i122 159
+L0 40 14
+R4
+R5
+r1
+!s85 0
+31
+R52
+R56
+R57
+!i113 0
+R7
+R8
+R9
+valtera_merlin_burst_adapter_min
+R53
+R1
+R51
+!i10b 1
+!s100 dzBAZ1ScnUII1;4M3?H400
+I4Zdnd>ZgYe1^]NGe@Lz7X2
+S1
+R0
+R43
+R54
+R55
+!i122 159
+L0 98 164
+R4
+R5
+r1
+!s85 0
+31
+R52
+R56
+R57
+!i113 0
+R7
+R8
+R9
+valtera_merlin_burst_adapter_subtractor
+R53
+R1
+R51
+!i10b 1
+!s100 A^5Ng4KJ6KHHB=Pnimn>Z0
+I<B2W@^O_4cnH30nFAQY==0
+S1
+R0
+R43
+R54
+R55
+!i122 159
+L0 77 13
+R4
+R5
+r1
+!s85 0
+31
+R52
+R56
+R57
+!i113 0
+R7
+R8
+R9
+valtera_merlin_burst_uncompressor
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv
+R1
+R42
+!i10b 1
+!s100 i1bZWNRMIH?]A3dHeHSfg2
+Iz9ZZXmKoKLMRhnVlTlgcE1
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv
+!i122 125
+L0 40 256
+R4
+R5
+r1
+!s85 0
+31
+R44
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_burst_uncompressor.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_master_agent
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_agent.sv
+R1
+Z58 !s110 1796342313
+!i10b 1
+!s100 jbQWhNil3iVoh;UbTzI6F2
+IiJ@]0=L<AizTjDaMgke`73
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_agent.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_agent.sv
+!i122 134
+L0 28 276
+R4
+R5
+r1
+!s85 0
+31
+Z59 !s108 1796342313.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_agent.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_agent.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_master_translator
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_translator.sv
+R1
+R58
+!i10b 1
+!s100 ILNR8;P]HQSDPaTGV[M=>0
+I8J3kVccl[oM4BGN7VQK>=0
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_translator.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_translator.sv
+!i122 136
+L0 32 525
+R4
+R5
+r1
+!s85 0
+31
+R59
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_translator.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_master_translator.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_slave_agent
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_agent.sv
+R1
+R58
+!i10b 1
+!s100 `Jk3V=>3M_hG;9XA<JLiI3
+I_gUh_:KS772Gjm2gLV@:n1
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_agent.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_agent.sv
+!i122 133
+L0 34 588
+R4
+R5
+r1
+!s85 0
+31
+R59
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_agent.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_agent.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_slave_translator
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_translator.sv
+R1
+R58
+!i10b 1
+!s100 l31VlRegYee1a?4ON5z6A2
+I<]fLSN0YCkWK6z:I[dnga3
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_translator.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_translator.sv
+!i122 135
+L0 35 448
+R4
+R5
+r1
+!s85 0
+31
+R59
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_translator.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_slave_translator.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_traffic_limiter
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_traffic_limiter.sv
+R1
+Z60 !s110 1796342314
+!i10b 1
+!s100 OR49VbMDTNI[MDi8?H5e20
+IT=:a<OzI^0b`l`731`:8?2
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_traffic_limiter.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_traffic_limiter.sv
+!i122 141
+L0 49 737
+R4
+R5
+r1
+!s85 0
+31
+Z61 !s108 1796342314.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_traffic_limiter.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_traffic_limiter.sv|
+!i113 0
+R7
+R8
+R9
+valtera_merlin_width_adapter
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_width_adapter.sv
+R1
+Z62 !s110 1796342310
+!i10b 1
+!s100 lB^g^:h>KaboaKMkjO;gK3
+Im:4XbdGj0D8AO`K_=:;DX0
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_width_adapter.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_width_adapter.sv
+!i122 123
+L0 25 1181
+R4
+R5
+r1
+!s85 0
+31
+Z63 !s108 1796342310.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_width_adapter.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_merlin_width_adapter.sv|
+!i113 0
+R7
+R8
+R9
+valtera_reset_controller
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_controller.v
+Z64 !s110 1796342295
+!i10b 1
+!s100 gEiOZd1;;=B0SiCd?HUG`0
+IG`TXghoWVGJ>N1Sgh1<`>1
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_controller.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_controller.v
+!i122 61
+L0 42 278
+R4
+R5
+r1
+!s85 0
+31
+Z65 !s108 1796342295.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_controller.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_controller.v|
+!i113 0
+R15
+R16
+R9
+valtera_reset_synchronizer
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_synchronizer.v
+R64
+!i10b 1
+!s100 ^S;S68hO:GV8JFJ^DhmfL2
+IeQPKI_LOOlbLJZFX95YBA2
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_synchronizer.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_synchronizer.v
+!i122 62
+L0 24 63
+R4
+R5
+r1
+!s85 0
+31
+R65
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_synchronizer.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_reset_synchronizer.v|
+!i113 0
+R15
+R16
+R9
+valtera_std_synchronizer_nocut
+2C:/fpga/ardus/soc_system/synthesis/submodules/altera_std_synchronizer_nocut.v
+R27
+!i10b 1
+!s100 d<0BBJQY2WIOHOhz?dI;a3
+ICzCZA_nj0aE;1^Gb<n75^2
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/altera_std_synchronizer_nocut.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/altera_std_synchronizer_nocut.v
+!i122 111
+L0 44 149
+R4
+R5
+r1
+!s85 0
+31
+R28
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/altera_std_synchronizer_nocut.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/altera_std_synchronizer_nocut.v|
+!i113 0
+R15
+R16
+R9
+vasync_cdc_fifo_altera
+2C:/fpga/ardus/soc_system/synthesis/submodules/async_cdc_fifo_altera.v
+Z66 !s110 1796342299
+!i10b 1
+!s100 7gZiDaUUHKP3L_`AU@mWP2
+I0c@O_@[;@85U@6Ol4]U@23
+R0
+Z67 w1795724513
+8C:/fpga/ardus/soc_system/synthesis/submodules/async_cdc_fifo_altera.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/async_cdc_fifo_altera.v
+!i122 72
+L0 3 71
+R4
+R5
+r1
+!s85 0
+31
+Z68 !s108 1796342298.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/async_cdc_fifo_altera.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/async_cdc_fifo_altera.v|
+!i113 0
+R15
+R16
+R9
+vaxis_frame_packager
+2C:/fpga/ardus/soc_system/synthesis/submodules/axis_frame_packager.v
+R66
+!i10b 1
+!s100 hZkgfB0[^7^=5HQO_b3k^1
+IelCUczE4oQfUcn=OL5Z;_3
+R0
+w1795971929
+8C:/fpga/ardus/soc_system/synthesis/submodules/axis_frame_packager.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/axis_frame_packager.v
+!i122 73
+L0 3 163
+R4
+R5
+r1
+!s85 0
+31
+Z69 !s108 1796342299.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/axis_frame_packager.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/axis_frame_packager.v|
+!i113 0
+R15
+R16
+R9
+vbyte_enable_generator
+Z70 2C:/fpga/ardus/soc_system/synthesis/submodules/byte_enable_generator.v
+Z71 !s110 1796342301
+!i10b 1
+!s100 RXK<XGjf6VO^0]Eb4f53Q2
+I@MQRIBCzISkC4mFDiS;`e0
+R0
+R43
+Z72 8C:/fpga/ardus/soc_system/synthesis/submodules/byte_enable_generator.v
+Z73 FC:/fpga/ardus/soc_system/synthesis/submodules/byte_enable_generator.v
+!i122 79
+L0 54 118
+R4
+R5
+r1
+!s85 0
+31
+Z74 !s108 1796342300.000000
+Z75 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/byte_enable_generator.v|
+Z76 !s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/byte_enable_generator.v|
+!i113 0
+R15
+R16
+R9
+vcsi2_packet_parser
+2C:/fpga/ardus/soc_system/synthesis/submodules/csi2_packet_parser.v
+R66
+!i10b 1
+!s100 _fVW?lEKzn7c09iRaWU<^2
+InXhc6eJR;S9BbJlN>C0FK1
+R0
+R67
+8C:/fpga/ardus/soc_system/synthesis/submodules/csi2_packet_parser.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/csi2_packet_parser.v
+!i122 74
+L0 3 141
+R4
+R5
+r1
+!s85 0
+31
+R69
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/csi2_packet_parser.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/csi2_packet_parser.v|
+!i113 0
+R15
+R16
+R9
+vcsr_block
+2C:/fpga/ardus/soc_system/synthesis/submodules/csr_block.v
+Z77 !s110 1796342302
+!i10b 1
+!s100 OT45RA=0RDWNXOdm^IEk50
+II_7[_dNKEBj0PWczjED<g0
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/csr_block.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/csr_block.v
+!i122 84
+L0 99 319
+R4
+R5
+r1
+!s85 0
+31
+Z78 !s108 1796342302.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/csr_block.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/csr_block.v|
+!i113 0
+R15
+R16
+R9
+vdescriptor_buffers
+2C:/fpga/ardus/soc_system/synthesis/submodules/descriptor_buffers.v
+R71
+!i10b 1
+!s100 o<DSlSLf7zRCNQ3^lGP``1
+II:_;WBB<l>7Q4WO>HV3Ea2
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/descriptor_buffers.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/descriptor_buffers.v
+!i122 83
+L0 54 368
+R4
+R5
+r1
+!s85 0
+31
+Z79 !s108 1796342301.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/descriptor_buffers.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/descriptor_buffers.v|
+!i113 0
+R15
+R16
+R9
+vdispatcher
+2C:/fpga/ardus/soc_system/synthesis/submodules/dispatcher.v
+R71
+!i10b 1
+!s100 ?G==2M;I^DPO^`>6_7SYi0
+I9EmeCKNSdKZiCdJhjCfIj3
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/dispatcher.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/dispatcher.v
+!i122 82
+L0 76 360
+R4
+R5
+r1
+!s85 0
+31
+R79
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/dispatcher.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/dispatcher.v|
+!i113 0
+R15
+R16
+R9
+vdphy_lane_aligner
+2C:/fpga/ardus/soc_system/synthesis/submodules/dphy_lane_aligner.v
+Z80 !s110 1796342300
+!i10b 1
+!s100 achk4TR3aonTdXgicAC<^0
+IhZz>2;?k1iDOga:_LM[]d0
+R0
+R67
+8C:/fpga/ardus/soc_system/synthesis/submodules/dphy_lane_aligner.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/dphy_lane_aligner.v
+!i122 75
+L0 3 92
+R4
+R5
+r1
+!s85 0
+31
+R69
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/dphy_lane_aligner.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/dphy_lane_aligner.v|
+!i113 0
+R15
+R16
+R9
+vfifo_buffer
+R17
+R18
+!i10b 1
+!s100 Y[EG6=DH7<GgihHBzCY6]2
+I3MY3GzJSFUfHWd69:N<XO0
+R0
+R19
+R20
+R21
+!i122 103
+L0 627 65
+R4
+R5
+r1
+!s85 0
+31
+R22
+R23
+R24
+!i113 0
+R15
+R16
+R9
+vfifo_buffer_scfifo_with_controls
+R17
+R18
+!i10b 1
+!s100 E:`0jQQY[O6E`9gB4I4E^3
+IAdo?EzR=4FSiD=zC<43FC2
+R0
+R19
+R20
+R21
+!i122 103
+L0 573 49
+R4
+R5
+r1
+!s85 0
+31
+R22
+R23
+R24
+!i113 0
+R15
+R16
+R9
+vfifo_buffer_single_clock_fifo
+R17
+R18
+!i10b 1
+!s100 e?^bb1OClAz302DVAL4hb3
+Ik3KGZWbnEkzILQddgR@mW0
+R0
+R19
+R20
+R21
+!i122 103
+L0 512 54
+R4
+R5
+r1
+!s85 0
+31
+R22
+R23
+R24
+!i113 0
+R15
+R16
+R9
+vfifo_to_packet
+R17
+R18
+!i10b 1
+!s100 gWoWC?c0;8n5SUmLhmRn<2
+I:7_KPT??4K<h?NlF>6Bk:0
+R0
+R19
+R20
+R21
+!i122 103
+L0 697 150
+R4
+R5
+r1
+!s85 0
+31
+R22
+R23
+R24
+!i113 0
+R15
+R16
+R9
+vfifo_with_byteenables
+2C:/fpga/ardus/soc_system/synthesis/submodules/fifo_with_byteenables.v
+R77
+!i10b 1
+!s100 3=g;iTX92aU85gQAnbBhP0
+IaTd^5aAacC0>nY3ET6Y7d0
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/fifo_with_byteenables.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/fifo_with_byteenables.v
+!i122 86
+L0 45 141
+R4
+R5
+r1
+!s85 0
+31
+R78
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/fifo_with_byteenables.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/fifo_with_byteenables.v|
+!i113 0
+R15
+R16
+R9
+vfive_hundred_twelve_bit_byteenable_FSM
+R70
+R71
+!i10b 1
+!s100 FB3OG7j@jcIV3PiTiIA3X0
+I6gC]:m?`4mH1fYQVIf;iJ2
+R0
+R43
+R72
+R73
+!i122 79
+L0 285 103
+R4
+R5
+r1
+!s85 0
+31
+R74
+R75
+R76
+!i113 0
+R15
+R16
+R9
+nfive_hundred_twelve_bit_byteenable_@f@s@m
+vhps_sdram
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram.v
+R38
+!i10b 1
+!s100 `>7L:1BKUoK:_`YnM^gin2
+Ih?0B`?caHe]eBSl[A4gUX3
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram.v
+!i122 93
+L0 9 808
+R4
+R5
+r1
+!s85 0
+31
+R39
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram.v|
+!i113 0
+R15
+R16
+R9
+vhps_sdram_p0
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0.sv
+R1
+R40
+!i10b 1
+!s100 E9JooLc29G=@CR@9njhmg2
+ICQ9U<g=n5UR@:HaQCTidL2
+S1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0.sv
+!i122 171
+L0 18 559
+R4
+R5
+r1
+!s85 0
+31
+R41
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0.sv|
+!i113 0
+R7
+R8
+R9
+vhps_sdram_p0_acv_hard_addr_cmd_pads
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v
+R38
+!i10b 1
+!s100 GiUSPAz<`aF2M1JOk<@;h3
+IF8ZYJA;akUkThFeek;WCL3
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v
+!i122 95
+L0 17 326
+R4
+R5
+r1
+!s85 0
+31
+R39
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_addr_cmd_pads.v|
+!i113 0
+R15
+R16
+R9
+vhps_sdram_p0_acv_hard_io_pads
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v
+R38
+!i10b 1
+!s100 zg^`KTnYHQkifY6W59JNE0
+IaE2UdSX_ghU_T7b_148nT0
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v
+!i122 96
+L0 17 313
+R4
+R5
+r1
+!s85 0
+31
+R39
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_io_pads.v|
+!i113 0
+R15
+R16
+R9
+vhps_sdram_p0_acv_hard_memphy
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v
+R38
+!i10b 1
+!s100 GjDUR]>_YD?K49AITH^]C3
+Ie1K@WWbOBo8PaA>d`G<A@3
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v
+!i122 97
+L0 21 796
+R4
+R5
+r1
+!s85 0
+31
+R39
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_hard_memphy.v|
+!i113 0
+R15
+R16
+R9
+vhps_sdram_p0_acv_ldc
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v
+Z81 !s110 1796342305
+!i10b 1
+!s100 7Phf`2][Z^;KiJ_a_Tig40
+Ib`:F]^H1nzN2<>FMOYA2?1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v
+!i122 98
+L0 17 104
+R4
+R5
+r1
+!s85 0
+31
+Z82 !s108 1796342305.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_acv_ldc.v|
+!i113 0
+R15
+R16
+R9
+vhps_sdram_p0_altdqdqs
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v
+R81
+!i10b 1
+!s100 N@3Xa0[3AH2ESX9XB?6KK2
+IglR5j6M3e[lk5eWNG]Hgb0
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v
+!i122 99
+L0 17 182
+R4
+R5
+r1
+!s85 0
+31
+R82
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_altdqdqs.v|
+!i113 0
+R15
+R16
+R9
+vhps_sdram_p0_clock_pair_generator
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v
+R81
+!i10b 1
+!s100 YG1I]z;o0UoVh]3>CH^zh2
+Ie<:VBZ:Ul5A=]z<ZgP8R?3
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v
+!i122 100
+L0 29 100
+R4
+R5
+r1
+!s85 0
+31
+R82
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_clock_pair_generator.v|
+!i113 0
+R15
+R16
+R9
+vhps_sdram_p0_generic_ddio
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v
+R81
+!i10b 1
+!s100 7>B0ikGIN^TKmAGhHzKJn2
+I7:5OJBlT;`a=RMFBZ1Vh;1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v
+!i122 101
+L0 17 73
+R4
+R5
+r1
+!s85 0
+31
+R82
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_p0_generic_ddio.v|
+!i113 0
+R15
+R16
+R9
+vhps_sdram_pll
+2C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_pll.sv
+R1
+R40
+!i10b 1
+!s100 <=]U1j7;Hmh<>Y]G9fnf01
+ImUz?Df=>f^BTWMJ:PT:[z3
+S1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_pll.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_pll.sv
+!i122 172
+L0 25 159
+R4
+R5
+r1
+!s85 0
+31
+R41
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_pll.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/hps_sdram_pll.sv|
+!i113 0
+R7
+R8
+R9
+vinterrupt_latency_counter
+2C:/fpga/ardus/soc_system/synthesis/submodules/interrupt_latency_counter.v
+Z83 !s110 1796342309
+!i10b 1
+!s100 9Qj<;A;k6b^YiWkS;88AC3
+IB=D>hcU@>QzI4noPL@HOo1
+R0
+Z84 w1795724505
+8C:/fpga/ardus/soc_system/synthesis/submodules/interrupt_latency_counter.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/interrupt_latency_counter.v
+!i122 116
+L0 18 331
+R4
+R5
+r1
+!s85 0
+31
+Z85 !s108 1796342309.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/interrupt_latency_counter.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/interrupt_latency_counter.v|
+!i113 0
+R15
+R16
+R9
+virq_detector
+2C:/fpga/ardus/soc_system/synthesis/submodules/irq_detector.v
+R83
+!i10b 1
+!s100 aCAmg]bVnKz?iEbbf9UZJ0
+II09[hdhOz9LYfJ:]L=OaE1
+R0
+R84
+8C:/fpga/ardus/soc_system/synthesis/submodules/irq_detector.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/irq_detector.v
+!i122 117
+L0 18 41
+R4
+R5
+r1
+!s85 0
+31
+R85
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/irq_detector.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/irq_detector.v|
+!i113 0
+R15
+R16
+R9
+vone_hundred_twenty_eight_bit_byteenable_FSM
+R70
+R71
+!i10b 1
+!s100 f6o`57Wbne^1`a1^L<oo^1
+IQocUnYgM4zMoc72]3OkG<1
+R0
+R43
+R72
+R73
+!i122 79
+L0 500 102
+R4
+R5
+r1
+!s85 0
+31
+R74
+R75
+R76
+!i113 0
+R15
+R16
+R9
+none_hundred_twenty_eight_bit_byteenable_@f@s@m
+vone_thousand_twenty_four_byteenable_FSM
+R70
+R71
+!i10b 1
+!s100 CCj0cARZo?j[ja[`GMP@e0
+I5daMd5oKh[h9JNhS1biF[0
+R0
+R43
+R72
+R73
+!i122 79
+L0 177 102
+R4
+R5
+r1
+!s85 0
+31
+R74
+R75
+R76
+!i113 0
+R15
+R16
+R9
+none_thousand_twenty_four_byteenable_@f@s@m
+vov9281_mipi_axis_top_altera
+2C:/fpga/ardus/soc_system/synthesis/submodules/ov9281_mipi_axis_top_altera.v
+R80
+!i10b 1
+!s100 _6je[=UAfA=O5Ef7jMiXD2
+I[dZTQW[OEIN0@H2Ac6hTa1
+R0
+w1795974731
+8C:/fpga/ardus/soc_system/synthesis/submodules/ov9281_mipi_axis_top_altera.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/ov9281_mipi_axis_top_altera.v
+!i122 76
+L0 3 166
+R4
+R5
+r1
+!s85 0
+31
+R74
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/ov9281_mipi_axis_top_altera.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/ov9281_mipi_axis_top_altera.v|
+!i113 0
+R15
+R16
+R9
+vpackets_to_fifo
+R17
+R18
+!i10b 1
+!s100 ESffi4E<`Xi39e0ZkDRFE0
+I]KRMI`3S[lIWNoEk:Nz1m1
+R0
+R19
+R20
+R21
+!i122 103
+L0 142 362
+R4
+R5
+r1
+!s85 0
+31
+R22
+R23
+R24
+!i113 0
+R15
+R16
+R9
+vpackets_to_master
+R17
+R18
+!i10b 1
+!s100 dFU6c=`TSi2CcF03IP8EF0
+IU^9cG;]i;00JO81?1SFmj2
+R0
+R19
+R20
+R21
+!i122 103
+L0 851 390
+R4
+R5
+r1
+!s85 0
+31
+R22
+R23
+R24
+!i113 0
+R15
+R16
+R9
+vread_signal_breakout
+2C:/fpga/ardus/soc_system/synthesis/submodules/read_signal_breakout.v
+R77
+!i10b 1
+!s100 hW1D>mAnf_^jzEaK8;c0W2
+I?=oRe:1D??lC>PTA<[j]Y1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/read_signal_breakout.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/read_signal_breakout.v
+!i122 87
+L0 42 96
+R4
+R5
+r1
+!s85 0
+31
+R78
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/read_signal_breakout.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/read_signal_breakout.v|
+!i113 0
+R15
+R16
+R9
+vresponse_block
+2C:/fpga/ardus/soc_system/synthesis/submodules/response_block.v
+R77
+!i10b 1
+!s100 o8jaH6hIL[mJmgQ6B1>9B1
+Il[G_OYU[FWzDA89jDQNCJ2
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/response_block.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/response_block.v
+!i122 85
+L0 61 167
+R4
+R5
+r1
+!s85 0
+31
+R78
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/response_block.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/response_block.v|
+!i113 0
+R15
+R16
+R9
+vsixteen_bit_byteenable_FSM
+R70
+R71
+!i10b 1
+!s100 RN5XHCSifYYfOJD=nG[Ya0
+I2^RCn4mDBD=2mZClFDn3J3
+R0
+R43
+R72
+R73
+!i122 79
+L0 818 21
+R4
+R5
+r1
+!s85 0
+31
+R74
+R75
+R76
+!i113 0
+R15
+R16
+R9
+nsixteen_bit_byteenable_@f@s@m
+vsixty_four_bit_byteenable_FSM
+R70
+R71
+!i10b 1
+!s100 LzO=7:Q>@b^V?m<=Q1SJe2
+IY;0Z=628ON301KeLIU3GY2
+R0
+R43
+R72
+R73
+!i122 79
+L0 606 102
+R4
+R5
+r1
+!s85 0
+31
+R74
+R75
+R76
+!i113 0
+R15
+R16
+R9
+nsixty_four_bit_byteenable_@f@s@m
+vsoc_system
+2C:/fpga/ardus/soc_system/synthesis/soc_system.v
+R64
+!i10b 1
+!s100 CUX>3VNnP;zJ7?`=:K0GM0
+IB^=`WNZS4TbMYjF02SWkl3
+R0
+w1795974748
+8C:/fpga/ardus/soc_system/synthesis/soc_system.v
+FC:/fpga/ardus/soc_system/synthesis/soc_system.v
+!i122 60
+L0 6 1070
+R4
+R5
+r1
+!s85 0
+31
+!s108 1796342294.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/soc_system.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis|C:/fpga/ardus/soc_system/synthesis/soc_system.v|
+!i113 0
+R15
+!s92 -work soc_system +incdir+C:/fpga/ardus/soc_system/synthesis -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+vsoc_system_button_pio
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_button_pio.v
+R29
+!i10b 1
+!s100 ;Z`;j:^oh3`ln7Lbj6aMG2
+IbJzd2Q]NTZ:QhbMjSniWR1
+R0
+R84
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_button_pio.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_button_pio.v
+!i122 115
+L0 21 110
+R4
+R5
+r1
+!s85 0
+31
+R30
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_button_pio.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_button_pio.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_dipsw_pio
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_dipsw_pio.v
+R29
+!i10b 1
+!s100 E72Z]K^9a]acdfoT@eUD90
+ILD7@BhQB==W_O?BO3AFBd3
+R0
+R84
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_dipsw_pio.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_dipsw_pio.v
+!i122 114
+L0 21 134
+R4
+R5
+r1
+!s85 0
+31
+R30
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_dipsw_pio.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_dipsw_pio.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_f2sdram_only_master
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_f2sdram_only_master.v
+R18
+!i10b 1
+!s100 @047czGYX=TU4bj697o[Z0
+IlLn>MG=23=jCbgO9kIzG62
+R0
+w1795724507
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_f2sdram_only_master.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_f2sdram_only_master.v
+!i122 102
+L0 9 346
+R4
+R5
+r1
+!s85 0
+31
+R82
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_f2sdram_only_master.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_f2sdram_only_master.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_hps_0
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0.v
+R13
+!i10b 1
+!s100 3HCgn@V7F6IlXQ0H2L3mV3
+IPX3<=8FKJ=8=a4nzZFl`n1
+R0
+R11
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0.v
+!i122 91
+L0 9 495
+R4
+R5
+r1
+!s85 0
+31
+R14
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_hps_0_hps_io
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0_hps_io.v
+R13
+!i10b 1
+!s100 7fl7[UZ9;3Vo5G>Pn2^i>2
+IcGf:M@5ToYVTl`1WjbVNc1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0_hps_io.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0_hps_io.v
+!i122 92
+L0 9 135
+R4
+R5
+r1
+!s85 0
+31
+R14
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0_hps_io.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_hps_0_hps_io.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_irq_mapper
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper.sv
+R1
+R62
+!i10b 1
+!s100 QGhH5AjJX2:8B73az?^m73
+Ik`B4bn<dDJOj;dKM;WnQK1
+S1
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper.sv
+!i122 121
+L0 31 31
+R4
+R5
+r1
+!s85 0
+31
+R63
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_irq_mapper_001
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_001.sv
+R1
+R62
+!i10b 1
+!s100 Nc@nk<OTJa@RWD7E<gJcg1
+Ib7zIMi<JiVSn]n46AP98:1
+S1
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_001.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_001.sv
+!i122 120
+L0 31 35
+R4
+R5
+r1
+!s85 0
+31
+R63
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_001.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_001.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_irq_mapper_002
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_002.sv
+R1
+R62
+!i10b 1
+!s100 0fbi?=R]6Czb[3fQe<?1G3
+IEnc2nN053S330fSeW@mH=2
+S1
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_002.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_002.sv
+!i122 119
+L0 31 26
+R4
+R5
+r1
+!s85 0
+31
+R85
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_002.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_irq_mapper_002.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_led_pio
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_led_pio.v
+R13
+!i10b 1
+!s100 _Cle^<[5F9j:JP2Pb:hFM3
+IDCLYWA<o_m=_6lTHT0Mek2
+R0
+R11
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_led_pio.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_led_pio.v
+!i122 90
+L0 21 46
+R4
+R5
+r1
+!s85 0
+31
+R14
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_led_pio.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_led_pio.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_mm_interconnect_0
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0.v
+Z86 !s110 1796342298
+!i10b 1
+!s100 HATX_MIZ@J9hZXR4D]^IK0
+IS[A;l1hhVdcFNmAo4Coa<0
+R0
+w1795724522
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0.v
+!i122 69
+L0 9 1989
+R4
+R5
+r1
+!s85 0
+31
+R68
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_mm_interconnect_0_avalon_st_adapter
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter.v
+R86
+!i10b 1
+!s100 @J;6Ahd;A9MoQ0I5[T1CB1
+IbVaDJ`=gQLi;iO;77YFzB0
+R0
+w1795724557
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter.v
+!i122 68
+Z87 L0 9 194
+R4
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_mm_interconnect_0_avalon_st_adapter_001
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001.v
+R86
+!i10b 1
+!s100 ZffK04YnfEiR]oN4[0Fla3
+I@:VO?`Alnm5C_O>g50Lg?0
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001.v
+!i122 70
+R87
+R4
+R5
+r1
+!s85 0
+31
+R68
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_mm_interconnect_0_avalon_st_adapter_001_error_adapter_0
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001_error_adapter_0.sv
+R1
+Z88 !s110 1796342317
+!i10b 1
+!s100 baGda437X3fKX=c_c=Ul63
+I@UnjJ8h2fG4KI80bC25`Q2
+S1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001_error_adapter_0.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001_error_adapter_0.sv
+!i122 153
+Z89 L0 66 41
+R4
+R5
+r1
+!s85 0
+31
+Z90 !s108 1796342317.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001_error_adapter_0.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_001_error_adapter_0.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv
+R1
+R31
+!i10b 1
+!s100 M^OcfLWK<Zb_Gic;3dB470
+I8963II1CoBk`g<8k2=IM?2
+S1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv
+!i122 146
+R89
+R4
+R5
+r1
+!s85 0
+31
+R32
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_cmd_demux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_demux.sv
+R1
+R51
+!i10b 1
+!s100 9M1]T<zDkU]mLYdklnNQ51
+IKc1?i]^AAAR3B9P<`1b2Y2
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_demux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_demux.sv
+!i122 157
+L0 43 87
+R4
+R5
+r1
+!s85 0
+31
+R52
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_demux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_demux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_cmd_mux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_mux.sv
+R1
+R51
+!i10b 1
+!s100 LO07Co3XZ@lhN@n;B:NS?0
+I>UYdmH1IDB906^V49hXg12
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_mux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_mux.sv
+!i122 156
+Z91 L0 51 270
+R4
+R5
+r1
+!s85 0
+31
+R52
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_mux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_cmd_mux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_router
+Z92 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router.sv
+R1
+R10
+!i10b 1
+!s100 U[l^8I@J0C:K0l[PGEg[M3
+Idg32n`_OEkQX_cE8LhCB>1
+S1
+R0
+R43
+Z93 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router.sv
+Z94 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router.sv
+!i122 162
+L0 84 154
+R4
+R5
+r1
+!s85 0
+31
+R12
+Z95 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router.sv|
+Z96 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_router_002
+Z97 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_002.sv
+R1
+R10
+!i10b 1
+!s100 l5X^eY5SO7TCGD<7nYlWF1
+I3;`TbRQ``>FMD^;8Z1JT52
+S1
+R0
+R43
+Z98 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_002.sv
+Z99 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_002.sv
+!i122 161
+Z100 L0 84 142
+R4
+R5
+r1
+!s85 0
+31
+R12
+Z101 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_002.sv|
+Z102 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_002.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_router_002_default_decode
+R97
+R1
+R10
+!i10b 1
+!s100 zm6K^RRcO1g;1cA3_D1l23
+IZ6BW9=Ymn:6h>ST2eahUh3
+S1
+R0
+R43
+R98
+R99
+!i122 161
+Z103 L0 45 37
+R4
+R5
+r1
+!s85 0
+31
+R12
+R101
+R102
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_router_003
+Z104 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_003.sv
+R1
+R51
+!i10b 1
+!s100 42@ZO7jkc;IoSSFH1zbHV1
+I]XVAeN7jZ1Fi7DmhlCI5d3
+S1
+R0
+R43
+Z105 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_003.sv
+Z106 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_003.sv
+!i122 160
+R100
+R4
+R5
+r1
+!s85 0
+31
+R52
+Z107 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_003.sv|
+Z108 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_router_003.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_router_003_default_decode
+R104
+R1
+R51
+!i10b 1
+!s100 UL@]o7Bj;M0a4>c@JdL:F1
+Ik?<NeZ]mN;hY^oMEl8S^W3
+S1
+R0
+R43
+R105
+R106
+!i122 160
+R103
+R4
+R5
+r1
+!s85 0
+31
+R52
+R107
+R108
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_router_default_decode
+R92
+R1
+R10
+!i10b 1
+!s100 c=i8KhEG1`>nEJ21Qk07R3
+ICjPf3kNmCm;[BLRGl<=gA1
+S1
+R0
+R43
+R93
+R94
+!i122 162
+R103
+R4
+R5
+r1
+!s85 0
+31
+R12
+R95
+R96
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_rsp_demux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_demux.sv
+R1
+R88
+!i10b 1
+!s100 ffc;z@KNRGcJJ?_I7`Ho63
+I9K=5[daoe@BgkITYeJ0Kk3
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_demux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_demux.sv
+!i122 155
+Z109 L0 43 72
+R4
+R5
+r1
+!s85 0
+31
+R90
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_demux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_demux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_0_rsp_mux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_mux.sv
+R1
+R88
+!i10b 1
+!s100 n2EaYB>^^AzULTAfc?i8e1
+IT@k2cfbWI8z><Y]0Hjff>0
+S1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_mux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_mux.sv
+!i122 154
+L0 51 313
+R4
+R5
+r1
+!s85 0
+31
+R90
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_mux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_0_rsp_mux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_1
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1.v
+R25
+!i10b 1
+!s100 hzD3c0f5IOl^kR`b?MQz<3
+Ih<>b3ihzehXM0DBWW?K@W2
+R0
+w1795724543
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1.v
+!i122 67
+L0 9 2831
+R4
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_mm_interconnect_1_cmd_demux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_demux.sv
+R1
+Z110 !s110 1796342316
+!i10b 1
+!s100 4bQ7R`Q<UFgTQ_zeShn_X0
+INXET8Q9=:??7?G;3j`P8G1
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_demux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_demux.sv
+!i122 150
+L0 43 132
+R4
+R5
+r1
+!s85 0
+31
+Z111 !s108 1796342316.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_demux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_demux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_1_cmd_mux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_mux.sv
+R1
+R110
+!i10b 1
+!s100 JPljeVY0F07<B<HkJ^RgX1
+I3QQ]Nb5OVV?1Ln6He`4<10
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_mux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_mux.sv
+!i122 149
+R91
+R4
+R5
+r1
+!s85 0
+31
+R111
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_mux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_cmd_mux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_1_router
+Z112 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router.sv
+R1
+R88
+!i10b 1
+!s100 ^=<=8lK_JN`9h6NDn7[Tb2
+IOfEfZldOAhD0nn:m=n=6T1
+S1
+R0
+R50
+Z113 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router.sv
+Z114 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router.sv
+!i122 152
+L0 84 175
+R4
+R5
+r1
+!s85 0
+31
+R90
+Z115 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router.sv|
+Z116 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_1_router_002
+Z117 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router_002.sv
+R1
+R88
+!i10b 1
+!s100 29iY8?i8SA`KD7HY=PIil2
+IKOLf<gN`NmBGTBzbIU=B?1
+S1
+R0
+R50
+Z118 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router_002.sv
+Z119 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router_002.sv
+!i122 151
+L0 84 134
+R4
+R5
+r1
+!s85 0
+31
+R111
+Z120 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router_002.sv|
+Z121 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_router_002.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_1_router_002_default_decode
+R117
+R1
+R88
+!i10b 1
+!s100 S2G;@0MIBcH>]:[?MQDTS3
+IiU9S_c`Y:iBn1fH5m8]9K3
+S1
+R0
+R50
+R118
+R119
+!i122 151
+R103
+R4
+R5
+r1
+!s85 0
+31
+R111
+R120
+R121
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_1_router_default_decode
+R112
+R1
+R88
+!i10b 1
+!s100 _jaEehZWW[SEcLjk`2elk0
+IO1STNOWcRe?MaFSPU^igB2
+S1
+R0
+R50
+R113
+R114
+!i122 152
+R103
+R4
+R5
+r1
+!s85 0
+31
+R90
+R115
+R116
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_1_rsp_demux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_demux.sv
+R1
+R110
+!i10b 1
+!s100 :Nz<XKUPWHOZZLU_fW8>U2
+I:U9A1?^YV`VZG9NGElUN72
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_demux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_demux.sv
+!i122 148
+R109
+R4
+R5
+r1
+!s85 0
+31
+R111
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_demux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_demux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_1_rsp_mux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_mux.sv
+R1
+R110
+!i10b 1
+!s100 HElc3O>4SbW]CAjlgQ88e0
+I;3hml2[h3?N5K>V?Oz>3?0
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_mux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_mux.sv
+!i122 147
+L0 51 373
+R4
+R5
+r1
+!s85 0
+31
+R111
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_mux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_1_rsp_mux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_2
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2.v
+R25
+!i10b 1
+!s100 0M09ARQ96dQmeJch[BLVo2
+Iaf0Wl>_U_CBVLk5hXT:j^2
+R0
+w1795724546
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2.v
+!i122 66
+L0 9 916
+R4
+R5
+r1
+!s85 0
+31
+R26
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_mm_interconnect_2_cmd_demux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_demux.sv
+R1
+R60
+!i10b 1
+!s100 ]OeMSK6UfUDl3f6bAiSgz3
+IX;WHA_FN5]2cBZ8:5<3l42
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_demux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_demux.sv
+!i122 140
+R109
+R4
+R5
+r1
+!s85 0
+31
+R61
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_demux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_demux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_2_cmd_mux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_mux.sv
+R1
+R60
+!i10b 1
+!s100 <AWT;ZWz=9FLM@IY8UM>A1
+I[2zn0672i;nn0@EPhULU72
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_mux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_mux.sv
+!i122 139
+Z122 L0 51 44
+R4
+R5
+r1
+!s85 0
+31
+R61
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_mux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_cmd_mux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_2_router
+Z123 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router.sv
+R1
+R31
+!i10b 1
+!s100 8`Z9az1?>M=gJ?JT8Hb;D1
+IDD];e0U[K`AK;9K8i?L0o2
+S1
+R0
+R50
+Z124 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router.sv
+Z125 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router.sv
+!i122 144
+L0 84 152
+R4
+R5
+r1
+!s85 0
+31
+R32
+Z126 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router.sv|
+Z127 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_2_router_001
+Z128 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router_001.sv
+R1
+R31
+!i10b 1
+!s100 b?EOGP@eA=`EfjS=jXX7c0
+I^YYDfAo5@o1l83V8G>L`42
+S1
+R0
+R50
+Z129 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router_001.sv
+Z130 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router_001.sv
+!i122 143
+L0 84 130
+R4
+R5
+r1
+!s85 0
+31
+R32
+Z131 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router_001.sv|
+Z132 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_router_001.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_2_router_001_default_decode
+R128
+R1
+R31
+!i10b 1
+!s100 <WfZY4dFQ>Nb;kYk@Pe?_1
+IH1m8PL1;bE1bS@g_DUK6K2
+S1
+R0
+R50
+R129
+R130
+!i122 143
+R103
+R4
+R5
+r1
+!s85 0
+31
+R32
+R131
+R132
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_2_router_default_decode
+R123
+R1
+R31
+!i10b 1
+!s100 mecX1Xfnh8M7>M;iQkYBP1
+Iz;K64dehRI[k9TdD9]lK_3
+S1
+R0
+R50
+R124
+R125
+!i122 144
+R103
+R4
+R5
+r1
+!s85 0
+31
+R32
+R126
+R127
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_2_rsp_demux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_demux.sv
+R1
+R60
+!i10b 1
+!s100 i8LVJfbO>;WdKk=GU[4Z>2
+I`Hhj727E`DgJFolMClGQ70
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_demux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_demux.sv
+!i122 138
+Z133 L0 43 57
+R4
+R5
+r1
+!s85 0
+31
+R61
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_demux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_demux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_2_rsp_mux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_mux.sv
+R1
+R60
+!i10b 1
+!s100 zz^5@J=[Td5^HD[0];Y680
+I3GP=BJd>dd30g6m:mY0iJ2
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_mux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_mux.sv
+!i122 137
+L0 51 293
+R4
+R5
+r1
+!s85 0
+31
+R59
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_mux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_2_rsp_mux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3.v
+R64
+!i10b 1
+!s100 Gn<1S<]c=eQBKHHT8akkH1
+I7708cbc?FVIF[8OaEb<;[0
+R0
+R19
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3.v
+!i122 63
+L0 9 1004
+R4
+R5
+r1
+!s85 0
+31
+R65
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_mm_interconnect_3_avalon_st_adapter
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter.v
+!s110 1796342296
+!i10b 1
+!s100 BcCi_nJTc9[d^c<n?Og;Q3
+I4S>T[lZCTU5=AI?5gjHok2
+R0
+w1795724561
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter.v
+!i122 64
+R87
+R4
+R5
+r1
+!s85 0
+31
+R65
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_mm_interconnect_3_avalon_st_adapter_error_adapter_0
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter_error_adapter_0.sv
+R1
+R62
+!i10b 1
+!s100 Z2D65ddX[7bfm7_[_W:dF3
+I:fWc7;@gR;1YiF80HY[:42
+S1
+R0
+R3
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter_error_adapter_0.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter_error_adapter_0.sv
+!i122 122
+R89
+R4
+R5
+r1
+!s85 0
+31
+R63
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter_error_adapter_0.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_avalon_st_adapter_error_adapter_0.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3_cmd_demux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_demux.sv
+R1
+Z134 !s110 1796342312
+!i10b 1
+!s100 F6?JSMZBdli`nTUPGBSSh2
+IY`BC[bORG@N<GLC3YN2DV2
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_demux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_demux.sv
+!i122 130
+R133
+R4
+R5
+r1
+!s85 0
+31
+Z135 !s108 1796342312.000000
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_demux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_demux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3_cmd_mux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_mux.sv
+R1
+R134
+!i10b 1
+!s100 lzBkKHVEn7c=XbQ[CD6Fg0
+IBCSQBQ0hETTdR9AdJ]@ai2
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_mux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_mux.sv
+!i122 129
+R91
+R4
+R5
+r1
+!s85 0
+31
+R135
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_mux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_cmd_mux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3_router
+Z136 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router.sv
+R1
+R134
+!i10b 1
+!s100 cMZg]BgY6ZCd8>_3J5V>O3
+I9Whjoh^T??iMb6:EXZ0<@1
+S1
+R0
+R50
+Z137 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router.sv
+Z138 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router.sv
+!i122 132
+L0 84 136
+R4
+R5
+r1
+!s85 0
+31
+R135
+Z139 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router.sv|
+Z140 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3_router_002
+Z141 2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router_002.sv
+R1
+R134
+!i10b 1
+!s100 HR9ShBNjc]4PP1idCOQAW3
+IWUC2M=^HOW^C`Rh9FDa@o1
+S1
+R0
+R50
+Z142 8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router_002.sv
+Z143 FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router_002.sv
+!i122 131
+L0 84 139
+R4
+R5
+r1
+!s85 0
+31
+R135
+Z144 !s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router_002.sv|
+Z145 !s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_router_002.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3_router_002_default_decode
+R141
+R1
+R134
+!i10b 1
+!s100 Kh32BSB_EO=zK;miD?T8>2
+IKm8BS<fd7RJ:FaGjf4^ZP0
+S1
+R0
+R50
+R142
+R143
+!i122 131
+R103
+R4
+R5
+r1
+!s85 0
+31
+R135
+R144
+R145
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3_router_default_decode
+R136
+R1
+R134
+!i10b 1
+!s100 1@OX@UWFNOaD=nD91Z__31
+I3nH6dBGZ<S8XEkU5e>3Ph0
+S1
+R0
+R50
+R137
+R138
+!i122 132
+R103
+R4
+R5
+r1
+!s85 0
+31
+R135
+R139
+R140
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3_rsp_demux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_demux.sv
+R1
+R134
+!i10b 1
+!s100 @In9ek?@QTIZDZ`:eLif>1
+IL_Q:aCDgaCnFfj97KaSV71
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_demux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_demux.sv
+!i122 128
+R109
+R4
+R5
+r1
+!s85 0
+31
+R44
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_demux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_demux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_mm_interconnect_3_rsp_mux
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_mux.sv
+R1
+R42
+!i10b 1
+!s100 dXYY4QWYQ;o5G1m^7B=d91
+IU`K3AhK>L^PmUG4gBB]7W3
+S1
+R0
+R50
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_mux.sv
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_mux.sv
+!i122 126
+R122
+R4
+R5
+r1
+!s85 0
+31
+R44
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_mux.sv|
+!s90 -reportprogress|300|-sv|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_mm_interconnect_3_rsp_mux.sv|
+!i113 0
+R7
+R8
+R9
+vsoc_system_msgdma_0
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_msgdma_0.v
+R80
+!i10b 1
+!s100 RWgGjT`9AUNE;9E7;:KKg0
+IQn8WmQ:4VLH[z?ePT9Ka]3
+R0
+R67
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_msgdma_0.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_msgdma_0.v
+!i122 77
+L0 9 134
+R4
+R5
+r1
+!s85 0
+31
+R74
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_msgdma_0.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_msgdma_0.v|
+!i113 0
+R15
+R16
+R9
+vsoc_system_sysid_qsys
+2C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_sysid_qsys.v
+R86
+!i10b 1
+!s100 ;:<VS4A?d60bQOVRZf4f[0
+IgP7:Sf0^XmIS44kUT=;O@0
+R0
+R67
+8C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_sysid_qsys.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/soc_system_sysid_qsys.v
+!i122 71
+L0 34 21
+R4
+R5
+r1
+!s85 0
+31
+R68
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_sysid_qsys.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/soc_system_sysid_qsys.v|
+!i113 0
+R15
+R16
+R9
+vST_to_MM_Adapter
+2C:/fpga/ardus/soc_system/synthesis/submodules/ST_to_MM_Adapter.v
+R71
+!i10b 1
+!s100 8l]Z_:5lcilC^;<Og;gmb3
+IX@4P;bKoX_l6;Ka[See0X3
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/ST_to_MM_Adapter.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/ST_to_MM_Adapter.v
+!i122 80
+L0 42 113
+R4
+R5
+r1
+!s85 0
+31
+R79
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/ST_to_MM_Adapter.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/ST_to_MM_Adapter.v|
+!i113 0
+R15
+R16
+R9
+n@s@t_to_@m@m_@adapter
+vstate_machine_counter
+2C:/fpga/ardus/soc_system/synthesis/submodules/state_machine_counter.v
+R83
+!i10b 1
+!s100 zXebS[UK2dgX^l9U6VTM?1
+Il`GVo57Wo^o;MEYS6i4AI0
+R0
+R84
+8C:/fpga/ardus/soc_system/synthesis/submodules/state_machine_counter.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/state_machine_counter.v
+!i122 118
+L0 18 108
+R4
+R5
+r1
+!s85 0
+31
+R85
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/state_machine_counter.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/state_machine_counter.v|
+!i113 0
+R15
+R16
+R9
+vthirty_two_bit_byteenable_FSM
+R70
+R71
+!i10b 1
+!s100 CMOn?dZIT19;1N3g83UZ40
+IZe[bnmOnEOU]g?9PmB2=72
+R0
+R43
+R72
+R73
+!i122 79
+L0 711 99
+R4
+R5
+r1
+!s85 0
+31
+R74
+R75
+R76
+!i113 0
+R15
+R16
+R9
+nthirty_two_bit_byteenable_@f@s@m
+vtwo_hundred_fifty_six_bit_byteenable_FSM
+R70
+R71
+!i10b 1
+!s100 OZcNlajEk>J[;>YNGSDSS3
+Ij_Xj@>H_6[0QB`I;W>Lj?2
+R0
+R43
+R72
+R73
+!i122 79
+L0 393 103
+R4
+R5
+r1
+!s85 0
+31
+R74
+R75
+R76
+!i113 0
+R15
+R16
+R9
+ntwo_hundred_fifty_six_bit_byteenable_@f@s@m
+vwrite_burst_control
+2C:/fpga/ardus/soc_system/synthesis/submodules/write_burst_control.v
+R71
+!i10b 1
+!s100 Dz13VMoHFcd]YY=ZMk51i2
+Id_;6Wc?6Eh8TjnDKI1P`H3
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/write_burst_control.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/write_burst_control.v
+!i122 81
+L0 56 245
+R4
+R5
+r1
+!s85 0
+31
+R79
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/write_burst_control.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/write_burst_control.v|
+!i113 0
+R15
+R16
+R9
+vwrite_master
+2C:/fpga/ardus/soc_system/synthesis/submodules/write_master.v
+R80
+!i10b 1
+!s100 Df?TjElDCENad:>aSOani1
+I@n2JlH6_@<F93@fn@mV4k1
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/write_master.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/write_master.v
+!i122 78
+L0 66 856
+R4
+R5
+r1
+!s85 0
+31
+R74
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/write_master.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/write_master.v|
+!i113 0
+R15
+R16
+R9
+vwrite_signal_breakout
+2C:/fpga/ardus/soc_system/synthesis/submodules/write_signal_breakout.v
+R13
+!i10b 1
+!s100 2Oc1WmXffi?CSWJMS1ZLf0
+I]9N0eK;a`]7CjzdQHhSQO0
+R0
+R43
+8C:/fpga/ardus/soc_system/synthesis/submodules/write_signal_breakout.v
+FC:/fpga/ardus/soc_system/synthesis/submodules/write_signal_breakout.v
+!i122 88
+L0 41 85
+R4
+R5
+r1
+!s85 0
+31
+R78
+!s107 C:/fpga/ardus/soc_system/synthesis/submodules/write_signal_breakout.v|
+!s90 -reportprogress|300|-work|soc_system|+incdir+C:/fpga/ardus/soc_system/synthesis/submodules|C:/fpga/ardus/soc_system/synthesis/submodules/write_signal_breakout.v|
+!i113 0
+R15
+R16
+R9

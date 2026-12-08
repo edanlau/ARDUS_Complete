@@ -1,0 +1,44 @@
+# Starts the drone stack at power-on with scripts/fly.sh, so nobody needs to
+# SSH in at the field. It runs in the tmux session "fly", exactly as if
+# started by hand: SSH in and `fly.sh -a` to watch it, `fly.sh -s` to stop it,
+# `fly.sh -m <scenario>` to start another mission.
+#
+# Which mission: the scenario name in ~/ersds_boot_mission (e.g. field_square),
+# or mission.yaml alone (the 5 m hover test) if that file is missing or empty.
+# A mission runs once per start, so each power-on is one mission.
+#
+# WARNING: with this enabled, the stack runs whenever the Pi has power. Arm only
+# with the mode switch on Position: armed on the ground in Offboard, it takes off.
+# On the bench: sudo systemctl stop ersds-drone
+#
+# Install on the Pi (change "justin" below if the Pi's user is different):
+#   sudo cp ~/ros2_px4_ws/src/ERSDS/Software/drone_bringup/systemd/ersds-drone.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now ersds-drone
+# Status and boot messages:   systemctl status ersds-drone
+# Turn off start at power-on: sudo systemctl disable --now ersds-drone
+
+[Unit]
+Description=ERSDS drone autonomy stack (scripts/fly.sh in tmux session "fly")
+# No network-online dependency: there is no network in the search area.
+After=local-fs.target
+
+[Service]
+# fly.sh starts the stack in tmux and exits; the stack keeps running in this
+# service until it is stopped.
+Type=oneshot
+RemainAfterExit=yes
+User=justin
+WorkingDirectory=/home/justin
+# tmux needs a terminal type even with no terminal attached.
+Environment=TERM=xterm-256color
+# ($$ is a literal $ for bash; systemd would expand a single one itself.)
+ExecStart=/bin/bash -c 'M=$$(tr -d "[:space:]" < /home/justin/ersds_boot_mission 2>/dev/null); exec /home/justin/ros2_px4_ws/src/ERSDS/Software/scripts/fly.sh -d $${M:+-m $$M}'
+# Stops it like Ctrl-c, so the flight recording is closed properly on shutdown.
+ExecStop=/home/justin/ros2_px4_ws/src/ERSDS/Software/scripts/fly.sh -s
+TimeoutStopSec=40
+# No automatic restart: a stack that restarts mid-flight could start a new mission.
+# If the Pi stack dies in the air, PX4's offboard-loss failsafe brings the drone home.
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

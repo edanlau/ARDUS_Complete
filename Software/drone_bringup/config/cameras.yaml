@@ -1,0 +1,22 @@
+# Camera geometry. Used by survey_planner, target_localizer, map_logger, and by
+# the launch files to publish each camera's mounting transform.
+#
+# mount: position (m) and rotation (rad) of the camera relative to base_link
+# (x forward, y left, z up). pitch 1.5708 (90 deg) points a forward-looking
+# camera straight down. Measure x/y/z on the real airframe.
+#
+# TODO: replace with the real cameras' datasheet values.
+/**:
+  ros__parameters:
+    rgb:
+      width_px: 1280
+      height_px: 720
+      hfov_deg: 62.2
+      vfov_deg: 48.8
+      mount: {x: 0.05, y: 0.0, z: -0.08, roll: 0.0, pitch: 1.5708, yaw: 0.0}
+    thermal:
+      width_px: 256
+      height_px: 192
+      hfov_deg: 56.0
+      vfov_deg: 42.0
+      mount: {x: 0.05, y: 0.03, z: -0.08, roll: 0.0, pitch: 1.5708, yaw: 0.0}

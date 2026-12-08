@@ -1,0 +1,11 @@
+# Scenario: the mission runs past its time limit.
+#   run_sim.sh -m mission_timeout
+# The default square takes about 30 s from takeoff; the limit here is 15 s.
+# Expect: safety_monitor reports "mission time 15 s (limit 15 s)", and
+# mission_state goes to RETURN with detail "safety: ..." partway round the square.
+#
+# A scenario is loaded after mission_sim.yaml and safety.yaml and lists only what
+# it changes. Write every number with a decimal point (15.0, not 15).
+/**:
+  ros__parameters:
+    max_mission_time_s: 15.0

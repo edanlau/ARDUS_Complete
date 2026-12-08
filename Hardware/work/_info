@@ -1,0 +1,282 @@
+m255
+K4
+z2
+Z0 !s12c _opt2
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+!s12c _opt1
+R1
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 dC:/fpga/ardus
+T_opt1
+!i145 1
+!i144 0
+!s110 1796342530
+VXzXJ9R3KJONcEa7JU4V_j0
+Z3 04 13 4 work tb_ov9281_top fast 0
+=1-7486e20288fd-6b120301-361-7cc8
+R1
+Z4 !s12f OEM100
+Z5 !s12b OEM100
+Z6 !s124 OEM10U7 
+Z7 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver
+Z8 tCvgOpt 0 defaultOptions 1107585188
+n@_opt1
+Z9 OL;O;2025.2;82
+R2
+T_opt2
+!i145 1
+!i144 0
+Z10 !s110 1796343164
+V?e6W?2o`>1n^R_Q_gaQ9=1
+R3
+=3-7486e20288fd-6b12057c-ab-3750
+R1
+R4
+R5
+R6
+R7
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver +acc
+R8
+n@_opt2
+R9
+vasync_cdc_fifo_altera
+Z11 2C:/fpga/ardus/rtl/async_cdc_fifo_altera.v|C:/fpga/ardus/rtl/axis_frame_packager.v|C:/fpga/ardus/rtl/csi2_packet_parser.v|C:/fpga/ardus/rtl/dphy_lane_aligner.v|C:/fpga/ardus/rtl/ov9281_mipi_axis_top_altera.v|C:/fpga/ardus/testbench/tb_ov9281_top.v
+Z12 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z13 !s110 1796342482
+!i10b 1
+!s100 2d^l?2TF70LEgbI40SR:H3
+IhU?m_H_?0;6Ndd:T=`]^g2
+S1
+R2
+w1794239990
+8C:/fpga/ardus/rtl/async_cdc_fifo_altera.v
+FC:/fpga/ardus/rtl/async_cdc_fifo_altera.v
+!i122 0
+L0 3 71
+Z14 VDg1SIo80bB@j0V0VzS_@n1
+Z15 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z16 !s108 1796342482.000000
+Z17 !s107 C:/fpga/ardus/testbench/tb_ov9281_top.v|C:/fpga/ardus/rtl/ov9281_mipi_axis_top_altera.v|C:/fpga/ardus/rtl/dphy_lane_aligner.v|C:/fpga/ardus/rtl/csi2_packet_parser.v|C:/fpga/ardus/rtl/axis_frame_packager.v|C:/fpga/ardus/rtl/async_cdc_fifo_altera.v|
+Z18 !s90 -reportprogress|300|-sv|+incdir+C:/fpga/ardus/rtl|C:/fpga/ardus/rtl/async_cdc_fifo_altera.v|C:/fpga/ardus/rtl/axis_frame_packager.v|C:/fpga/ardus/rtl/csi2_packet_parser.v|C:/fpga/ardus/rtl/dphy_lane_aligner.v|C:/fpga/ardus/rtl/ov9281_mipi_axis_top_altera.v|C:/fpga/ardus/testbench/tb_ov9281_top.v|
+!i113 0
+Z19 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z20 !s92 -sv +incdir+C:/fpga/ardus/rtl -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z21 tCvgOpt 0 defaultOptions 1085333592
+vaxis_frame_packager
+R11
+R12
+R13
+!i10b 1
+!s100 Mhb9AL0ADWl2@G04R8nA;2
+I:mH@?1nfSb?jol@fQ:fh73
+S1
+R2
+w1795971929
+8C:/fpga/ardus/rtl/axis_frame_packager.v
+FC:/fpga/ardus/rtl/axis_frame_packager.v
+!i122 0
+L0 3 163
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R20
+R21
+vcsi2_packet_parser
+R11
+R12
+R13
+!i10b 1
+!s100 9Udb3PfLb<;bTZ9a55^5f3
+IJnRRh_353HPNn`5hiZ>X;2
+S1
+R2
+w1792347188
+8C:/fpga/ardus/rtl/csi2_packet_parser.v
+FC:/fpga/ardus/rtl/csi2_packet_parser.v
+!i122 0
+L0 3 141
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R20
+R21
+vdphy_lane_aligner
+R11
+R12
+R13
+!i10b 1
+!s100 DcF[4Tzz>dAOXHIM@E:^G2
+Ib5e:[iPFUz4n37ciG8dMG2
+S1
+R2
+w1794330306
+8C:/fpga/ardus/rtl/dphy_lane_aligner.v
+FC:/fpga/ardus/rtl/dphy_lane_aligner.v
+!i122 0
+L0 3 92
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R20
+R21
+vmipi_lvds_rx_ip
+Z22 2C:/fpga/ardus/db/mipi_lvds_rx_ip_lvds_rx.v|C:/fpga/ardus/mipi_lvds_rx_ip.v
+R12
+Z23 !s110 1796342565
+!i10b 1
+!s100 ;Ah8XKk<5kDZcg4>bEYDD2
+I0McYOk^84bMjSeU=Ge7?a1
+S1
+R2
+w1795729191
+8C:/fpga/ardus/mipi_lvds_rx_ip.v
+FC:/fpga/ardus/mipi_lvds_rx_ip.v
+!i122 2
+L0 1 36
+R14
+R15
+r1
+!s85 0
+31
+Z24 !s108 1796342565.000000
+Z25 !s107 C:/fpga/ardus/mipi_lvds_rx_ip.v|C:/fpga/ardus/db/mipi_lvds_rx_ip_lvds_rx.v|
+Z26 !s90 -reportprogress|300|-sv|C:/fpga/ardus/db/mipi_lvds_rx_ip_lvds_rx.v|C:/fpga/ardus/mipi_lvds_rx_ip.v|
+!i113 0
+R19
+R21
+vmipi_lvds_rx_ip_altclkctrl
+R22
+R12
+R23
+!i10b 1
+!s100 =gA:?69<W2M56M;[^KW]e3
+IlR;[m4M3zSECAe=OK0;z12
+S1
+R2
+Z27 w1795726254
+Z28 8C:/fpga/ardus/db/mipi_lvds_rx_ip_lvds_rx.v
+Z29 FC:/fpga/ardus/db/mipi_lvds_rx_ip_lvds_rx.v
+!i122 2
+L0 34 33
+R14
+R15
+r1
+!s85 0
+31
+R24
+R25
+R26
+!i113 0
+R19
+R21
+vmipi_lvds_rx_ip_lvds_rx
+R22
+R12
+R23
+!i10b 1
+!s100 B;Wazn[^NzUJT4C_>JiIW2
+I3;B`CEH4]1U1V:hBEUT;f3
+S1
+R2
+R27
+R28
+R29
+!i122 2
+L0 73 268
+R14
+R15
+r1
+!s85 0
+31
+R24
+R25
+R26
+!i113 0
+R19
+R21
+vov9281_mipi_axis_top_altera
+R11
+R12
+R13
+!i10b 1
+!s100 Em:K0R`0NdIHLJ7zB8J8W3
+IgNHDLHog2DSL>VoZV`2P00
+S1
+R2
+w1795974731
+8C:/fpga/ardus/rtl/ov9281_mipi_axis_top_altera.v
+FC:/fpga/ardus/rtl/ov9281_mipi_axis_top_altera.v
+!i122 0
+L0 3 166
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R20
+R21
+vtb_ov9281_top
+2C:/fpga/ardus/testbench/tb_ov9281_top.v
+R12
+R10
+!i10b 1
+!s100 Ll5J8MZCZ8WjDN]n^jnza3
+I46ZYBc=mZl`;d`fEJ=3@K0
+S1
+R2
+w1796343145
+8C:/fpga/ardus/testbench/tb_ov9281_top.v
+FC:/fpga/ardus/testbench/tb_ov9281_top.v
+!i122 4
+L0 3 100
+R14
+R15
+r1
+!s85 0
+31
+!s108 1796343164.000000
+!s107 C:/fpga/ardus/testbench/tb_ov9281_top.v|
+!s90 -reportprogress|300|-sv|C:/fpga/ardus/testbench/tb_ov9281_top.v|
+!i113 0
+R19
+R21

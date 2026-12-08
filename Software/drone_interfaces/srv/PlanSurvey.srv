@@ -1,0 +1,13 @@
+# mission_manager asks survey_planner for a lawnmower pattern.
+# Camera field of view comes from cameras.yaml, not from the request.
+
+float64[] area_latitudes        # Search polygon corners, WGS84 degrees, in order
+float64[] area_longitudes
+float64 origin_latitude         # PX4 local-frame origin (ref_lat/ref_lon from
+float64 origin_longitude        # vehicle_local_position), for lat/lon -> ENU
+float32 altitude_m              # Search altitude above home
+float32 overlap                 # 0 to 1, fraction shared by neighbouring tracks
+---
+bool success
+string message
+geometry_msgs/PoseArray waypoints   # Local ENU, frame_id "map"

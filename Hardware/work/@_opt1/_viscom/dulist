@@ -1,0 +1,7 @@
+1 15 mipi_lvds_rx_ip 4 fast 18 C:/fpga/ardus/work 0 0 0 0 8 0
+1 17 dphy_lane_aligner 4 fast 18 C:/fpga/ardus/work 0 0 131072 0 192 0
+1 18 csi2_packet_parser 4 fast 18 C:/fpga/ardus/work 0 0 0 0 515 0
+1 21 async_cdc_fifo_altera 4 fast 18 C:/fpga/ardus/work 0 0 0 0 226 0
+1 19 axis_frame_packager 4 fast 18 C:/fpga/ardus/work 0 0 131072 0 301 0
+1 27 ov9281_mipi_axis_top_altera 4 fast 18 C:/fpga/ardus/work 0 0 262144 0 1485 0
+1 13 tb_ov9281_top 4 fast 18 C:/fpga/ardus/work 0 0 262144 0 1701 0

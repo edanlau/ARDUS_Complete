@@ -1,0 +1,34 @@
+# Simulation mission. Same keys as mission.yaml.
+#
+# Write every number with a decimal point (5.0, not 5): ROS rejects a whole
+# number in a list of decimals, and the node will not start.
+/**:
+  ros__parameters:
+    # Waypoint flight, until survey_planner is written. x, y, z triples in metres
+    # from where the drone took off: x = East, y = North, z = Up.
+    # With align_with_takeoff_heading (below), the whole pattern is turned about the
+    # takeoff point so the first leg points where the drone faced at takeoff.
+    # This one flies a 10 m square at 5 m, then returns.
+    waypoints_enu: [0.0, 0.0, 5.0,
+                    10.0, 0.0, 5.0,
+                    10.0, 10.0, 5.0,
+                    0.0, 10.0, 5.0,
+                    0.0, 0.0, 5.0]
+    takeoff_altitude_m: 5.0
+    climb_rate_m_s: 1.0
+    cruise_speed_m_s: 3.0
+    acceptance_radius_m: 1.0      # "Arrived" when this close to a waypoint
+    waypoint_hold_s: 2.0          # Hover this long at each waypoint
+    face_first_leg: true          # Face along the first leg for the whole flight (false: keep the takeoff heading)
+    align_with_takeoff_heading: true  # Turn the pattern so its first leg points where the drone
+                                      # faces at takeoff (false: waypoints are East/North)
+    landed_disarm_s: 5.0          # Backup: disarm if PX4 has not, this long after landing
+
+    # Survey (used once survey_planner exists): a ~100 m box just north-east of
+    # PX4 SITL's default home (47.397742, 8.545594).
+    area_latitudes: [47.3980, 47.3980, 47.3989, 47.3989]
+    area_longitudes: [8.5460, 8.5473, 8.5473, 8.5460]
+    search_altitude_m: 20.0
+    track_overlap: 0.2
+    investigate_targets: true
+    investigate_hold_s: 3.0

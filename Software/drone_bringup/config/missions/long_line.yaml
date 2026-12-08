@@ -1,0 +1,15 @@
+# Scenario: a normal flight, longer than the default square.
+#   run_sim.sh -m long_line
+# Expect: TAKEOFF -> TRANSIT -> SEARCH -> RETURN ("all waypoints done") -> COMPLETE.
+#
+# A scenario is loaded after mission_sim.yaml and safety.yaml and lists only what
+# it changes. Write every number with a decimal point (5.0, not 5).
+/**:
+  ros__parameters:
+    # Out 60 m east at 10 m and back. x = East, y = North, z = Up, metres from home.
+    waypoints_enu: [0.0, 0.0, 10.0,
+                    60.0, 0.0, 10.0,
+                    0.0, 0.0, 10.0]
+    takeoff_altitude_m: 10.0
+    cruise_speed_m_s: 3.0         # Slow enough for early real flights
+    waypoint_hold_s: 0.0

@@ -1,0 +1,9 @@
+# Detection tuning. Used by fpga_bridge, thermal_detector and target_localizer.
+/**:
+  ros__parameters:
+    rgb_min_confidence: 0.5         # Drop FPGA detections below this
+    thermal_threshold: 0.6          # 0..1 of the frame's value range; tune on the bench
+    person_min_area_m2: 0.15        # Warm-blob size limits, in ground area, so they
+    person_max_area_m2: 2.0         #   work at any altitude
+    merge_distance_m: 5.0           # Hits closer than this are the same target
+    confirm_hits: 3                 # Detections needed before a target is reported

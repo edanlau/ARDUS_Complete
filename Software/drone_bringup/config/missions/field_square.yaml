@@ -1,0 +1,28 @@
+# Scenario: a 10 m square at 5 m and 2 m/s, the first real waypoint flight (test ladder step 4).
+# Fly it after the 5 m hover in mission.yaml has worked. Slow, then Return.
+#
+#   ros2 launch drone_bringup drone.launch.py mission:=field_square
+#
+# With align_with_takeoff_heading (on in mission.yaml and mission_sim.yaml) the whole
+# pattern turns with the drone: read East as "straight ahead of the drone at takeoff"
+# and North as "to its left".
+# Seen from above (x = East, y = North), starting over the takeoff point H:
+#
+#    4 <----- 3
+#    |        ^
+#    v        |
+#   1,5 ----> 2      1 is straight above H; 5 comes back to it
+#    H
+#
+# Lists only what it changes; everything else comes from mission.yaml and safety.yaml.
+/**:
+  ros__parameters:
+    waypoints_enu: [0.0, 0.0, 5.0,
+                    10.0, 0.0, 5.0,
+                    10.0, 10.0, 5.0,
+                    0.0, 10.0, 5.0,
+                    0.0, 0.0, 5.0]
+    takeoff_altitude_m: 5.0
+    cruise_speed_m_s: 2.0
+    waypoint_hold_s: 3.0
+    max_mission_time_s: 180.0   # Plenty for this square; a stuck mission comes home

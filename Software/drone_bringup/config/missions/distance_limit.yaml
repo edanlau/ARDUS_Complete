@@ -1,0 +1,22 @@
+# Scenario: the drone flies past the distance-from-home limit.
+#   run_sim.sh -m distance_limit
+# The mission goes 40 m east; safety_monitor's limit here is 20 m.
+# Expect: safety_monitor reports "21 m from home (limit 20 m)" or so, and
+# mission_state goes to RETURN with detail "safety: ...".
+#
+# max_distance_from_home_m is also the limit mission_manager checks waypoints
+# against at startup, so it is set here for safety_monitor only: under /**,
+# mission_manager would refuse this mission before takeoff.
+#
+# A scenario is loaded after mission_sim.yaml and safety.yaml and lists only what
+# it changes. Write every number with a decimal point (20.0, not 20).
+/**:
+  ros__parameters:
+    waypoints_enu: [0.0, 0.0, 5.0,
+                    40.0, 0.0, 5.0,
+                    0.0, 0.0, 5.0]
+    waypoint_hold_s: 0.0
+
+safety_monitor:
+  ros__parameters:
+    max_distance_from_home_m: 20.0

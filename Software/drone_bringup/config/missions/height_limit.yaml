@@ -1,0 +1,22 @@
+# Scenario: the drone climbs past the height limit.
+#   run_sim.sh -m height_limit
+# The mission climbs to 30 m; safety_monitor's limit here is 15 m.
+# Expect: safety_monitor reports "16 m above home (limit 15 m)" or so, and
+# mission_state goes to RETURN with detail "safety: ...".
+#
+# max_height_above_home_m is also the limit mission_manager checks waypoints
+# against at startup, so it is set here for safety_monitor only: under /**,
+# mission_manager would refuse this mission before takeoff.
+#
+# A scenario is loaded after mission_sim.yaml and safety.yaml and lists only what
+# it changes. Write every number with a decimal point (15.0, not 15).
+/**:
+  ros__parameters:
+    waypoints_enu: [0.0, 0.0, 5.0,
+                    0.0, 0.0, 30.0,
+                    0.0, 0.0, 5.0]
+    waypoint_hold_s: 0.0
+
+safety_monitor:
+  ros__parameters:
+    max_height_above_home_m: 15.0

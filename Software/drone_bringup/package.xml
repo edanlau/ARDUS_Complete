@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>drone_bringup</name>
+  <version>0.0.1</version>
+  <description>Launch files, parameter files and the boot service for the ERSDS drone</description>
+  <maintainer email="edanchuklauzon@gmail.com">eric</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <exec_depend>drone_interfaces</exec_depend>
+  <exec_depend>drone_autonomy</exec_depend>
+  <exec_depend>drone_perception</exec_depend>
+
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>v4l2_camera</exec_depend>
+  <exec_depend>ros2bag</exec_depend>
+  <exec_depend>rosbag2_storage_default_plugins</exec_depend>
+  <!-- Simulation only, install by hand on the dev machine: ros-jazzy-ros-gz-bridge -->
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
